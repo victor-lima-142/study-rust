@@ -1,0 +1,8 @@
+[Desktop Entry]
+        Type=Application
+        Name=System Monitor App
+        Exec=/usr/local/bin/system_monitor
+        Icon=/home/victor-reboredo/Projects/study/rust/step 2/svg_to_desktop/system-monitor.png
+        Terminal=false
+        Categories=Utility;System;
+        

@@ -1,0 +1,45 @@
+# Compilação
+/target/
+**/*.rs.bk
+*.pdb
+**/target/**
+**/target
+target/**
+
+# Cargo
+Cargo.lock  # Para bibliotecas, faça commit para binários
+**/*.rs.bk
+
+# IDEs e Editores
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ/CLion
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Rust Rover
+.fleet/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Gerados pelo build
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Profiling e debugging
+flamegraph.svg
+perf.data
+perf.data.old
